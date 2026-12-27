@@ -1,0 +1,17 @@
+{
+  "name": "autosched",
+  "displayName": "自动定时任务",
+  "version": "1.0.0",
+  "description": "Keep long agent sessions going across 5-hour limits using the host's own scheduler. Explicit-only, with Plus (pre-armed 5h reset timer), Pro (+1 min on unfinished work), and auto modes.",
+  "author": {
+    "name": "xuyu0245-coder",
+    "url": "https://github.com/xuyu0245-coder"
+  },
+  "homepage": "https://github.com/xuyu0245-coder/autosched",
+  "repository": "https://github.com/xuyu0245-coder/autosched",
+  "suggestedPrompts": [
+    "/autosched Plus — 开始前先定 5 小时重置定时任务，完成后未做完再改下一分钟",
+    "/autosched Pro — 当前轮完成后如果还有剩余工作再定下一分钟",
+    "/autosched — 在当前会话以自动模式启用自动定时任务"
+  ]
+}

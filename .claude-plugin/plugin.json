@@ -1,0 +1,11 @@
+{
+  "name": "autosched",
+  "version": "1.0.0",
+  "description": "Keep long agent sessions going across 5-hour limits using the host's own scheduler.",
+  "author": {
+    "name": "xuyu0245-coder"
+  },
+  "repository": "https://github.com/xuyu0245-coder/autosched",
+  "license": "MIT",
+  "skills": "./skills/"
+}

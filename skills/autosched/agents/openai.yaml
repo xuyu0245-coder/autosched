@@ -1,0 +1,6 @@
+interface:
+  display_name: "自动定时任务"
+  short_description: "跨 5 小时限额的自动定时任务（auto / Plus / Pro）"
+  default_prompt: "使用 $autosched Plus，在当前会话启用自动定时任务。"
+policy:
+  allow_implicit_invocation: false
